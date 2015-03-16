@@ -6,10 +6,12 @@ The short answer is: _whatever format you like_, as long as in the end you trans
 
 For example, you can read a space-separated dataset as follows:
 
-`BufferedReader in = new BufferedReader(new FileReader(datasetFile));`
 `
-                String line = null;
-                while((line=in.readLine())!=null) {
+BufferedReader in = new BufferedReader(new FileReader(datasetFile));
+String line = null;
+`
+`                
+while((line=in.readLine())!=null) {
                         String[] tmp = line.split("\\s");
                         
                         double[] x = new double[tmp.length];
