@@ -1,4 +1,4 @@
-Please take a look at the TestX.java files, which should give you a good idea on how to run JBIRCH.
+Please take a look at the [TestX.java files](https://github.com/perdisci/jbirch/tree/master/src/edu/gatech/gtisc/jbirch/test), which should give you a good idea on how to run JBIRCH.
 
 I get this question a lot: "what is the format of the dataset?"
 
